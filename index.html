@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamlet - Spektakl Teatralny | Teatr Narodowy</title>
+    <meta name="description" content="Zapraszamy na wyjątkowe przedstawienie Hamleta w reżyserii Jana Kowalskiego. Spektakl pełen emocji i głębi psychologicznej.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-theater-masks"></i>
+                <span>Teatr Narodowy</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#hero" class="nav-link">Strona główna</a>
+                <a href="#about" class="nav-link">O spektaklu</a>
+                <a href="#cast" class="nav-link">Obsada</a>
+                <a href="#schedule" class="nav-link">Repertuar</a>
+                <a href="#reviews" class="nav-link">Recenzje</a>
+                <a href="#contact" class="nav-link">Kontakt</a>
+            </div>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Hamlet</h1>
+                <p class="hero-subtitle">William Shakespeare</p>
+                <p class="hero-description">
+                    Tragedia o miłości, zdradzie i zemście. Spektakl, który poruszy każde serce i zmusi do refleksji nad naturą człowieka.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('schedule')">
+                        <i class="fas fa-ticket-alt"></i>
+                        Kup Bilety
+                    </button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('about')">
+                        <i class="fas fa-play"></i>
+                        Zobacz Zwiastun
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Hamlet na scenie">
+                    </div>
+                    <div class="card-content">
+                        <h3>Premiera</h3>
+                        <p>15 marca 2025</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>5.0/5</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>O Spektaklu</h2>
+                <p>Poznaj historię, która zmieniła teatr na zawsze</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Hamlet - Książę Danii</h3>
+                    <p>
+                        Spektakl "Hamlet" w reżyserii Jana Kowalskiego to nowoczesna interpretacja jednego z najważniejszych dzieł Williama Shakespeare'a. 
+                        Przedstawienie łączy klasyczną tragedię z współczesnymi środkami wyrazu, tworząc unikalne doświadczenie teatralne.
+                    </p>
+                    <p>
+                        Historia młodego księcia, który odkrywa prawdę o śmierci swojego ojca i staje przed moralnym dylematem zemsty, 
+                        jest opowiedziana w sposób, który przemawia do współczesnego widza.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Czas trwania</h4>
+                                <p>3 godziny 15 minut</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-language"></i>
+                            <div>
+                                <h4>Język</h4>
+                                <p>Polski</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <h4>Wiek</h4>
+                                <p>Od 16 lat</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-gallery">
+                    <div class="gallery-grid">
+                        <div class="gallery-item large">
+                            <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1169&q=80" alt="Scena z Hamleta">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Aktor na scenie">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Teatr">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cast Section -->
+    <section id="cast" class="cast">
+        <div class="container">
+            <div class="section-header">
+                <h2>Obsada</h2>
+                <p>Poznaj aktorów, którzy ożywiają postacie na scenie</p>
+            </div>
+            <div class="cast-grid">
+                <div class="cast-member">
+                    <div class="cast-photo">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Marek Nowak">
+                    </div>
+                    <div class="cast-info">
+                        <h3>Marek Nowak</h3>
+                        <p class="cast-role">Hamlet</p>
+                        <p class="cast-bio">Uznany aktor teatralny i filmowy, laureat wielu nagród za role dramatyczne.</p>
+                    </div>
+                </div>
+                <div class="cast-member">
+                    <div class="cast-photo">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Anna Kowalska">
+                    </div>
+                    <div class="cast-info">
+                        <h3>Anna Kowalska</h3>
+                        <p class="cast-role">Ofelia</p>
+                        <p class="cast-bio">Młoda aktorka o wyjątkowym talencie dramatycznym i głębi emocjonalnej.</p>
+                    </div>
+                </div>
+                <div class="cast-member">
+                    <div class="cast-photo">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Piotr Wiśniewski">
+                    </div>
+                    <div class="cast-info">
+                        <h3>Piotr Wiśniewski</h3>
+                        <p class="cast-role">Klaudiusz</p>
+                        <p class="cast-bio">Doświadczony aktor charakterystyczny, specjalizujący się w rolach antagonistycznych.</p>
+                    </div>
+                </div>
+                <div class="cast-member">
+                    <div class="cast-photo">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Maria Zielińska">
+                    </div>
+                    <div class="cast-info">
+                        <h3>Maria Zielińska</h3>
+                        <p class="cast-role">Gertruda</p>
+                        <p class="cast-bio">Aktorka o wieloletnim doświadczeniu, znana z ról królewskich i dramatycznych.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="schedule">
+        <div class="container">
+            <div class="section-header">
+                <h2>Repertuar</h2>
+                <p>Sprawdź terminy spektakli i zarezerwuj swoje miejsce</p>
+            </div>
+            <div class="schedule-content">
+                <div class="schedule-info">
+                    <div class="venue-info">
+                        <h3>Teatr Narodowy</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Plac Teatralny 1, 00-950 Warszawa</p>
+                        <p><i class="fas fa-phone"></i> +48 22 692 06 00</p>
+                        <p><i class="fas fa-envelope"></i> bilety@teatrnarodowy.pl</p>
+                    </div>
+                    <div class="ticket-info">
+                        <h3>Ceny biletów</h3>
+                        <div class="price-list">
+                            <div class="price-item">
+                                <span>I kategoria</span>
+                                <span>120 zł</span>
+                            </div>
+                            <div class="price-item">
+                                <span>II kategoria</span>
+                                <span>90 zł</span>
+                            </div>
+                            <div class="price-item">
+                                <span>III kategoria</span>
+                                <span>60 zł</span>
+                            </div>
+                            <div class="price-item">
+                                <span>Ulgowy</span>
+                                <span>40 zł</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="schedule-dates">
+                    <h3>Najbliższe spektakle</h3>
+                    <div class="dates-grid">
+                        <div class="date-card">
+                            <div class="date-header">
+                                <span class="month">MAR</span>
+                                <span class="day">15</span>
+                            </div>
+                            <div class="date-content">
+                                <h4>Sobota</h4>
+                                <p>19:00</p>
+                                <span class="status available">Dostępne</span>
+                            </div>
+                        </div>
+                        <div class="date-card">
+                            <div class="date-header">
+                                <span class="month">MAR</span>
+                                <span class="day">18</span>
+                            </div>
+                            <div class="date-content">
+                                <h4>Wtorek</h4>
+                                <p>19:00</p>
+                                <span class="status limited">Ostatnie miejsca</span>
+                            </div>
+                        </div>
+                        <div class="date-card">
+                            <div class="date-header">
+                                <span class="month">MAR</span>
+                                <span class="day">22</span>
+                            </div>
+                            <div class="date-content">
+                                <h4>Sobota</h4>
+                                <p>19:00</p>
+                                <span class="status available">Dostępne</span>
+                            </div>
+                        </div>
+                        <div class="date-card">
+                            <div class="date-header">
+                                <span class="month">MAR</span>
+                                <span class="day">25</span>
+                            </div>
+                            <div class="date-content">
+                                <h4>Wtorek</h4>
+                                <p>19:00</p>
+                                <span class="status sold-out">Wyczerpane</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary btn-large">
+                        <i class="fas fa-ticket-alt"></i>
+                        Kup Bilety Online
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <div class="section-header">
+                <h2>Recenzje</h2>
+                <p>Co mówią krytycy i widzowie o naszym spektaklu</p>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Jan Kowalski">
+                            <div>
+                                <h4>Jan Kowalski</h4>
+                                <p>Krytyk teatralny</p>
+                            </div>
+                        </div>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">
+                        "Rewelacyjna interpretacja Hamleta! Marek Nowak stworzył postać pełną głębi i emocji. 
+                        Reżyseria Jana Kowalskiego nadała klasycznemu tekstowi nowoczesny wymiar."
+                    </p>
+                    <span class="review-source">Gazeta Teatralna</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Anna Nowak">
+                            <div>
+                                <h4>Anna Nowak</h4>
+                                <p>Widz</p>
+                            </div>
+                        </div>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">
+                        "Niesamowite przeżycie! Scenografia, muzyka i gra aktorska na najwyższym poziomie. 
+                        Spektakl, który zostanie w pamięci na długo."
+                    </p>
+                    <span class="review-source">Google Reviews</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Piotr Wiśniewski">
+                            <div>
+                                <h4>Piotr Wiśniewski</h4>
+                                <p>Recenzent</p>
+                            </div>
+                        </div>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">
+                        "Świetna obsada i nowoczesna reżyseria. Spektakl łączy tradycję z innowacją, 
+                        tworząc unikalne doświadczenie teatralne."
+                    </p>
+                    <span class="review-source">Teatr.pl</span>
+                </div>
+            </div>
+            <div class="reviews-actions" style="text-align:center; margin-top: 40px;">
+                <button class="btn btn-primary btn-large" onclick="openReviewModal()">
+                    <i class="fas fa-plus"></i>
+                    Dodaj Swoją Opinię
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Kontakt</h2>
+                <p>Skontaktuj się z nami w sprawie biletów i informacji</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Adres</h4>
+                            <p>Plac Teatralny 1<br>00-950 Warszawa</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telefon</h4>
+                            <p>+48 22 692 06 00</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>bilety@teatrnarodowy.pl</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Godziny otwarcia</h4>
+                            <p>Pon-Pt: 10:00-19:00<br>Sb-Nd: 12:00-18:00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Imię i nazwisko" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Telefon">
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Wybierz temat</option>
+                                <option value="bilety">Zakup biletów</option>
+                                <option value="informacje">Informacje o spektaklu</option>
+                                <option value="grupy">Rezerwacje grupowe</option>
+                                <option value="inne">Inne</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Wiadomość" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            Wyślij Wiadomość
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-theater-masks"></i>
+                        <span>Teatr Narodowy</span>
+                    </div>
+                    <p>Najstarszy teatr w Polsce, prezentujący najwyższej jakości spektakle od 1765 roku.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Repertuar</h4>
+                    <ul>
+                        <li><a href="#">Hamlet</a></li>
+                        <li><a href="#">Romeo i Julia</a></li>
+                        <li><a href="#">Makbet</a></li>
+                        <li><a href="#">Otello</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Informacje</h4>
+                    <ul>
+                        <li><a href="#">O teatrze</a></li>
+                        <li><a href="#">Historia</a></li>
+                        <li><a href="#">Zespół</a></li>
+                        <li><a href="#">Kontakt</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Zapisz się, aby otrzymywać informacje o nowych spektaklach</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Twój email">
+                        <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Teatr Narodowy. Wszystkie prawa zastrzeżone.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Review Modal -->
+    <div id="reviewModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Dodaj Opinię</h3>
+                <button class="modal-close" onclick="closeReviewModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <form id="reviewForm" class="review-form">
+                <div class="form-group">
+                    <label for="reviewerName">Imię i nazwisko *</label>
+                    <input type="text" id="reviewerName" name="reviewerName" required>
+                </div>
+                <div class="form-group">
+                    <label for="reviewerType">Typ recenzenta *</label>
+                    <select id="reviewerType" name="reviewerType" required>
+                        <option value="">Wybierz typ</option>
+                        <option value="widz">Widz</option>
+                        <option value="krytyk">Krytyk teatralny</option>
+                        <option value="student">Student</option>
+                        <option value="inny">Inny</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="reviewRating">Ocena *</label>
+                    <div class="rating-input">
+                        <div class="stars">
+                            <i class="far fa-star" data-rating="1"></i>
+                            <i class="far fa-star" data-rating="2"></i>
+                            <i class="far fa-star" data-rating="3"></i>
+                            <i class="far fa-star" data-rating="4"></i>
+                            <i class="far fa-star" data-rating="5"></i>
+                        </div>
+                        <span class="rating-text">Wybierz ocenę</span>
+                        <input type="hidden" id="reviewRating" name="reviewRating" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="reviewText">Twoja opinia *</label>
+                    <textarea id="reviewText" name="reviewText" rows="5" placeholder="Podziel się swoimi wrażeniami ze spektaklu..." required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="reviewSource">Źródło (opcjonalnie)</label>
+                    <input type="text" id="reviewSource" name="reviewSource" placeholder="np. Google Reviews, Facebook, własna strona">
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn btn-secondary" onclick="closeReviewModal()">Anuluj</button>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                        Opublikuj Opinię
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
